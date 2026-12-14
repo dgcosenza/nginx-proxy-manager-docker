@@ -30,7 +30,8 @@ RUN set -eux; \
     yarn --cwd /src/frontend install --frozen-lockfile; \
     yarn --cwd /src/frontend locale-compile; \
     yarn --cwd /src/frontend build; \
-    yarn --cwd /src/backend install --production --frozen-lockfile; \
+    node -e 'const fs=require("fs"); const p=JSON.parse(fs.readFileSync("/src/backend/package.json","utf8")); p.resolutions={...(p.resolutions||{}), "basic-ftp":"^6.2.4", "minimatch":"^11.0.8", "tar":"^8.1.0"}; fs.writeFileSync("/src/backend/package.json", JSON.stringify(p,null,2)+"\n");'; \
+    yarn --cwd /src/backend install --production; \
     yarn cache clean; \
     install -d /out/app /out/rootfs /out/notices; \
     cp -a /src/backend/. /out/app/; \
@@ -38,6 +39,7 @@ RUN set -eux; \
     cp -a /src/docker/rootfs/etc/nginx /out/rootfs/nginx; \
     cp -a /src/docker/rootfs/var/www /out/rootfs/www; \
     rm -f /out/rootfs/nginx/conf.d/dev.conf; \
+    node -e 'const fs=require("fs"), f="/out/app/schema/paths/nginx/certificates/certID/upload/post.json"; if(fs.existsSync(f)){const j=JSON.parse(fs.readFileSync(f,"utf8")); if(j.requestBody?.content?.["multipart/form-data"]?.examples) delete j.requestBody.content["multipart/form-data"].examples; fs.writeFileSync(f, JSON.stringify(j,null,2)+"\n");}'; \
     install -m 0644 /src/LICENSE /out/notices/LICENSE
 
 # ---- Stage 2: hardened, rootless Debian 13 + Node 24 + NGINX + Certbot -----

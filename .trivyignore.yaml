@@ -1,0 +1,5 @@
+secrets:
+  - id: sendgrid-api-token
+    paths:
+      - app/frontend/assets/index-*.js
+    statement: "False positive on ISO 3166 country-code string (SA.SB.SC.SD.SE.SG...) bundled by country-flag-icons."

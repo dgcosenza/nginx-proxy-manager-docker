@@ -315,6 +315,7 @@ jobs:
           vuln-type: 'os,library'
           severity: 'UNKNOWN,LOW,MEDIUM,HIGH,CRITICAL'
           ignore-unfixed: true
+          trivyignores: '.trivyignore.yaml'
           output: 'trivy-results-${{ matrix.arch }}.sarif'
           exit-code: '0'
 
@@ -333,6 +334,7 @@ jobs:
           vuln-type: 'os,library'
           severity: 'UNKNOWN,LOW,MEDIUM,HIGH,CRITICAL'
           ignore-unfixed: true
+          trivyignores: '.trivyignore.yaml'
           exit-code: '1'
 
       - name: Scan SPDX SBOM with Grype — HARD GATE (0 fixable findings of any severity, ${{ matrix.arch }})
