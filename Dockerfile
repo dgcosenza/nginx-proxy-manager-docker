@@ -39,7 +39,7 @@ RUN set -eux; \
     cp -a /src/docker/rootfs/etc/nginx /out/rootfs/nginx; \
     cp -a /src/docker/rootfs/var/www /out/rootfs/www; \
     rm -f /out/rootfs/nginx/conf.d/dev.conf; \
-    node -e 'const fs=require("fs"), f="/out/app/schema/paths/nginx/certificates/certID/upload/post.json"; if(fs.existsSync(f)){const j=JSON.parse(fs.readFileSync(f,"utf8")); if(j.requestBody?.content?.["multipart/form-data"]?.examples) delete j.requestBody.content["multipart/form-data"].examples; fs.writeFileSync(f, JSON.stringify(j,null,2)+"\n");}'; \
+    node -e 'const fs=require("fs"), p=require("path"); function strip(o){if(Array.isArray(o))return o.forEach(strip); if(o&&typeof o==="object"){delete o.examples; delete o.example; Object.values(o).forEach(strip);}} function walk(d){for(const e of fs.readdirSync(d,{withFileTypes:true})){const f=p.join(d,e.name); if(e.isDirectory())walk(f); else if(f.endsWith(".json")){const j=JSON.parse(fs.readFileSync(f,"utf8")); strip(j); fs.writeFileSync(f,JSON.stringify(j));}}} walk("/out/app/schema");'; \
     install -m 0644 /src/LICENSE /out/notices/LICENSE
 
 # ---- Stage 2: hardened, rootless Debian 13 + Node 24 + NGINX + Certbot -----

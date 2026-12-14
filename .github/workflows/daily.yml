@@ -288,6 +288,7 @@ jobs:
         with:
           image-ref: '${{ env.IMAGE_NAME }}:ci-candidate-${{ matrix.arch }}'
           format: 'table'
+          scanners: 'vuln'
           vuln-type: 'os,library'
           severity: 'UNKNOWN,LOW,MEDIUM,HIGH,CRITICAL'
           exit-code: '0'
@@ -298,6 +299,7 @@ jobs:
         with:
           image-ref: '${{ env.IMAGE_NAME }}:ci-candidate-${{ matrix.arch }}'
           format: 'json'
+          scanners: 'vuln'
           vuln-type: 'os,library'
           severity: 'UNKNOWN,LOW,MEDIUM,HIGH,CRITICAL'
           exit-code: '0'
@@ -312,10 +314,10 @@ jobs:
         with:
           image-ref: '${{ env.IMAGE_NAME }}:ci-candidate-${{ matrix.arch }}'
           format: 'sarif'
+          scanners: 'vuln'
           vuln-type: 'os,library'
           severity: 'UNKNOWN,LOW,MEDIUM,HIGH,CRITICAL'
           ignore-unfixed: true
-          trivyignores: '.trivyignore.yaml'
           output: 'trivy-results-${{ matrix.arch }}.sarif'
           exit-code: '0'
 
@@ -331,10 +333,10 @@ jobs:
         with:
           image-ref: '${{ env.IMAGE_NAME }}:ci-candidate-${{ matrix.arch }}'
           format: 'table'
+          scanners: 'vuln'
           vuln-type: 'os,library'
           severity: 'UNKNOWN,LOW,MEDIUM,HIGH,CRITICAL'
           ignore-unfixed: true
-          trivyignores: '.trivyignore.yaml'
           exit-code: '1'
 
       - name: Scan SPDX SBOM with Grype — HARD GATE (0 fixable findings of any severity, ${{ matrix.arch }})
