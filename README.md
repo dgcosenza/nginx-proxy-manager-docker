@@ -54,7 +54,17 @@ A source-built, multi-arch, rootless **Debian 13 (`trixie-slim`)** container ima
 | Component | Resolved Version |
 | --- | --- |
 | Nginx Proxy Manager | `2.17.1` |
-| Base OS | `Debian 13 (trixie-slim)` |
+| Base OS | `Debian 13.8 (trixie-slim)` |
+| Architectures | `linux/amd64, linux/arm64` |
+| Compressed size (per arch) | `amd64: 135.6 MB, arm64: 135.8 MB` |
+| Last verified build (UTC) | `2026-12-14` |
+| Published multi-arch digest | `dgcosenza/nginx-proxy-manager@sha256:c1d54dc1885eb688627b1c760457d246ac624b2bd0bf22e288dee298175807ac` |
+| GHCR mirror | `ghcr.io/dgcosenza/nginx-proxy-manager@sha256:c1d54dc1885eb688627b1c760457d246ac624b2bd0bf22e288dee298175807ac` |
+| GitLab mirror | `registry.gitlab.com/dgcosenza/containers/nginx-proxy-manager@sha256:c1d54dc1885eb688627b1c760457d246ac624b2bd0bf22e288dee298175807ac` |
+| Supply chain | Cosign OIDC signed + SPDX & CycloneDX SBOM attestations + SLSA Build L3 provenance |
+| Security gate (Trivy + Grype on SBOM) | **0 fixable findings of any severity** (27 upstream-unfixed) |
+
+Currently tracked upstream-unfixed findings (no fix released): `CVE-2025-66471`, `CVE-2025-69720`, `CVE-2026-113351`, `CVE-2026-115506`, `CVE-2026-117610`, `CVE-2026-118370`, `CVE-2026-119373`, `CVE-2026-119374`, `CVE-2026-119379`, `CVE-2026-12064` (+17 more in CI artifacts).
 <!-- versions:end -->
 
 ---
