@@ -1,0 +1,24 @@
+services:
+  nginx-proxy-manager:
+    image: dgcosenza/nginx-proxy-manager:latest
+    container_name: nginx-proxy-manager
+    restart: unless-stopped
+    cap_drop:
+      - ALL
+    security_opt:
+      - no-new-privileges:true
+    tmpfs:
+      - /tmp:uid=1000,gid=1000,mode=1777,size=64m
+    volumes:
+      - npm_data:/data
+      - npm_letsencrypt:/etc/letsencrypt
+    ports:
+      - "80:8080"
+      - "443:8443"
+      - "127.0.0.1:81:8181"
+    environment:
+      TZ: UTC
+
+volumes:
+  npm_data:
+  npm_letsencrypt:
