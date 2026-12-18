@@ -59,10 +59,10 @@ A source-built, multi-arch, rootless **Debian 13 (`trixie-slim`)** container ima
 | Base OS | `Debian 13.8 (trixie-slim)` |
 | Architectures | `linux/amd64, linux/arm64` |
 | Compressed size (per arch) | `amd64: 135.6 MB, arm64: 135.8 MB` |
-| Last verified build (UTC) | `2026-12-17` |
-| Published multi-arch digest | `dgcosenza/nginx-proxy-manager@sha256:a841b4bdfa2b620dd19b2ba17ef5595599041ec48030e99a88e2616c94ccdcaa` |
-| GHCR mirror | `ghcr.io/dgcosenza/nginx-proxy-manager@sha256:a841b4bdfa2b620dd19b2ba17ef5595599041ec48030e99a88e2616c94ccdcaa` |
-| GitLab mirror | `registry.gitlab.com/dgcosenza/containers/nginx-proxy-manager@sha256:a841b4bdfa2b620dd19b2ba17ef5595599041ec48030e99a88e2616c94ccdcaa` |
+| Last verified build (UTC) | `2026-12-18` |
+| Published multi-arch digest | `dgcosenza/nginx-proxy-manager@sha256:323e732894d734bed33a81437bf94ab53cef8657f4047a721aa57ec5ee350ed0` |
+| GHCR mirror | `ghcr.io/dgcosenza/nginx-proxy-manager@sha256:323e732894d734bed33a81437bf94ab53cef8657f4047a721aa57ec5ee350ed0` |
+| GitLab mirror | `registry.gitlab.com/dgcosenza/containers/nginx-proxy-manager@sha256:323e732894d734bed33a81437bf94ab53cef8657f4047a721aa57ec5ee350ed0` |
 | Supply chain | Cosign OIDC signed + SPDX & CycloneDX SBOM attestations + SLSA Build L3 provenance |
 | Security gate (Trivy + Grype on SBOM) | **0 fixable findings of any severity** (30 upstream-unfixed) |
 
