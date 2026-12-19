@@ -10,8 +10,8 @@
     "linux/arm64"
   ],
   "sizes_mb": {
-    "amd64": "135.6",
-    "arm64": "135.8"
+    "amd64": "135.4",
+    "arm64": "135.5"
   },
   "signed": true,
   "slsa_provenance": true,
@@ -20,12 +20,12 @@
     "Base OS": "Debian 13.8 (trixie-slim)"
   },
   "base_image": "debian:trixie-slim",
-  "base_digest": "sha256:8aa5a7bf5a1955bddbe7d74fcdd0b91ab30e74362a8b73af672b0481b35b44a0",
+  "base_digest": "sha256:353279db7fe205451ab3aaf24621c31ce51c344b72fc8a1e9e8003dc03833747",
   "debian_version": "13.8",
-  "build_date": "2026-12-18",
-  "built_at_utc": "2026-12-18T13:10:44Z",
-  "image_digest": "dgcosenza/nginx-proxy-manager@sha256:323e732894d734bed33a81437bf94ab53cef8657f4047a721aa57ec5ee350ed0",
-  "ghcr_digest": "ghcr.io/dgcosenza/nginx-proxy-manager@sha256:323e732894d734bed33a81437bf94ab53cef8657f4047a721aa57ec5ee350ed0",
+  "build_date": "2026-12-19",
+  "built_at_utc": "2026-12-19T12:38:50Z",
+  "image_digest": "dgcosenza/nginx-proxy-manager@sha256:e41b8bec6f79595e164c09ae45282561a7859fa5a595e66aad7fc264d164a5f0",
+  "ghcr_digest": "ghcr.io/dgcosenza/nginx-proxy-manager@sha256:e41b8bec6f79595e164c09ae45282561a7859fa5a595e66aad7fc264d164a5f0",
   "fixable_critical_high": 0,
   "unfixed_cves": [
     "CVE-2025-66471",
@@ -42,6 +42,8 @@
     "CVE-2026-137717",
     "CVE-2026-137992",
     "CVE-2026-15308",
+    "CVE-2026-154739",
+    "CVE-2026-154740",
     "CVE-2026-16742",
     "CVE-2026-19445",
     "CVE-2026-19553",

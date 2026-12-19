@@ -58,15 +58,15 @@ A source-built, multi-arch, rootless **Debian 13 (`trixie-slim`)** container ima
 | Nginx Proxy Manager | `2.17.1` |
 | Base OS | `Debian 13.8 (trixie-slim)` |
 | Architectures | `linux/amd64, linux/arm64` |
-| Compressed size (per arch) | `amd64: 135.6 MB, arm64: 135.8 MB` |
-| Last verified build (UTC) | `2026-12-18` |
-| Published multi-arch digest | `dgcosenza/nginx-proxy-manager@sha256:323e732894d734bed33a81437bf94ab53cef8657f4047a721aa57ec5ee350ed0` |
-| GHCR mirror | `ghcr.io/dgcosenza/nginx-proxy-manager@sha256:323e732894d734bed33a81437bf94ab53cef8657f4047a721aa57ec5ee350ed0` |
-| GitLab mirror | `registry.gitlab.com/dgcosenza/containers/nginx-proxy-manager@sha256:323e732894d734bed33a81437bf94ab53cef8657f4047a721aa57ec5ee350ed0` |
+| Compressed size (per arch) | `amd64: 135.4 MB, arm64: 135.5 MB` |
+| Last verified build (UTC) | `2026-12-19` |
+| Published multi-arch digest | `dgcosenza/nginx-proxy-manager@sha256:e41b8bec6f79595e164c09ae45282561a7859fa5a595e66aad7fc264d164a5f0` |
+| GHCR mirror | `ghcr.io/dgcosenza/nginx-proxy-manager@sha256:e41b8bec6f79595e164c09ae45282561a7859fa5a595e66aad7fc264d164a5f0` |
+| GitLab mirror | `registry.gitlab.com/dgcosenza/containers/nginx-proxy-manager@sha256:e41b8bec6f79595e164c09ae45282561a7859fa5a595e66aad7fc264d164a5f0` |
 | Supply chain | Cosign OIDC signed + SPDX & CycloneDX SBOM attestations + SLSA Build L3 provenance |
-| Security gate (Trivy + Grype on SBOM) | **0 fixable findings of any severity** (30 upstream-unfixed) |
+| Security gate (Trivy + Grype on SBOM) | **0 fixable findings of any severity** (32 upstream-unfixed) |
 
-Currently tracked upstream-unfixed findings (no fix released): `CVE-2025-66471`, `CVE-2025-69720`, `CVE-2026-113351`, `CVE-2026-115506`, `CVE-2026-117610`, `CVE-2026-118370`, `CVE-2026-119373`, `CVE-2026-119374`, `CVE-2026-119379`, `CVE-2026-119586` (+20 more in CI artifacts).
+Currently tracked upstream-unfixed findings (no fix released): `CVE-2025-66471`, `CVE-2025-69720`, `CVE-2026-113351`, `CVE-2026-115506`, `CVE-2026-117610`, `CVE-2026-118370`, `CVE-2026-119373`, `CVE-2026-119374`, `CVE-2026-119379`, `CVE-2026-119586` (+22 more in CI artifacts).
 <!-- versions:end -->
 
 ---
