@@ -29,6 +29,7 @@
 [![Upstream License](https://img.shields.io/badge/upstream-MIT-green?logo=opensourceinitiative&logoColor=white)](https://github.com/NginxProxyManager/nginx-proxy-manager/blob/develop/LICENSE)
 [![GitHub Issues](https://img.shields.io/github/issues/dgcosenza/nginx-proxy-manager-docker?logo=github)](https://github.com/dgcosenza/nginx-proxy-manager-docker/issues)
 [![FNX Labs Catalog](https://img.shields.io/badge/catalog-FNX%20Labs-0b1020?logo=githubpages&logoColor=white)](https://dgcosenza.github.io/)
+[![Retention Policy](https://img.shields.io/endpoint?url=https%3A%2F%2Fdgcosenza.github.io%2Fbadges%2Fcatalog%2Fretention.json)](https://dgcosenza.github.io/#retention-policy)
 
 A source-built, multi-arch, rootless **Debian 13 (`trixie-slim`)** container image of [Nginx Proxy Manager](https://nginxproxymanager.com/) combining Debian 13 NGINX, Node 24 LTS, and Certbot without legacy s6-overlay dependencies. Maintained by **Daniel G. Cosenza from FNX Labs**.
 
@@ -82,6 +83,8 @@ Identical OCI digests are published to **Docker Hub** (`dgcosenza/nginx-proxy-ma
 | `<version>` (e.g. `2.17.1`) | Moving | Latest Debian 13 rebuild of that NPM release. |
 | `2` | Moving | Latest verified NPM v2 build. |
 | `latest` | Moving | Latest verified NPM build. |
+
+**Retention policy:** Floating/series tags (`latest`, version series) and GitHub Releases are kept indefinitely; current + 2 prior upstream versions are protected; daily `*-YYYYMMDD` snapshots are retained for **30 days** (min 14) and `sha-*` tags for **14 days** (min 7), pruned weekly on Sundays — see the [FNX Labs Retention & Cleanup Policy](https://dgcosenza.github.io/#retention-policy).
 
 **Production pinning:** Pin by immutable digest:
 
