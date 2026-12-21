@@ -20,12 +20,12 @@
     "Base OS": "Debian 13.8 (trixie-slim)"
   },
   "base_image": "debian:trixie-slim",
-  "base_digest": "sha256:353279db7fe205451ab3aaf24621c31ce51c344b72fc8a1e9e8003dc03833747",
+  "base_digest": "sha256:faa19aad47c2bab02ff384beff2e98af8a452d6a089015a639b502e123d48979",
   "debian_version": "13.8",
-  "build_date": "2026-12-20",
-  "built_at_utc": "2026-12-20T12:44:22Z",
-  "image_digest": "dgcosenza/nginx-proxy-manager@sha256:42d1d11de4c64427fa4981a9bf2327f86b5da7d5f259daee3d05e483048fa67d",
-  "ghcr_digest": "ghcr.io/dgcosenza/nginx-proxy-manager@sha256:42d1d11de4c64427fa4981a9bf2327f86b5da7d5f259daee3d05e483048fa67d",
+  "build_date": "2026-12-21",
+  "built_at_utc": "2026-12-21T15:56:14Z",
+  "image_digest": "dgcosenza/nginx-proxy-manager@sha256:c11a83a83dbb1d76f71f4ffe3442e74590b93efeaa3ddd929173e339203637b6",
+  "ghcr_digest": "ghcr.io/dgcosenza/nginx-proxy-manager@sha256:c11a83a83dbb1d76f71f4ffe3442e74590b93efeaa3ddd929173e339203637b6",
   "fixable_critical_high": 0,
   "unfixed_cves": [
     "CVE-2025-66471",
