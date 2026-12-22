@@ -30,7 +30,7 @@ RUN set -eux; \
     yarn --cwd /src/frontend install --frozen-lockfile; \
     yarn --cwd /src/frontend locale-compile; \
     yarn --cwd /src/frontend build; \
-    node -e 'const fs=require("fs"); const p=JSON.parse(fs.readFileSync("/src/backend/package.json","utf8")); p.resolutions={...(p.resolutions||{}), "basic-ftp":"^6.2.4", "minimatch":"^11.0.8", "mysql2":"^3.25.0", "tar":"^8.1.0"}; fs.writeFileSync("/src/backend/package.json", JSON.stringify(p,null,2)+"\n");'; \
+    node -e 'const fs=require("fs"); const p=JSON.parse(fs.readFileSync("/src/backend/package.json","utf8")); p.dependencies={...(p.dependencies||{}), "mysql2":"^3.25.0"}; p.resolutions={...(p.resolutions||{}), "basic-ftp":"^6.2.4", "minimatch":"^11.0.8", "mysql2":"^3.25.0", "tar":"^8.1.0"}; fs.writeFileSync("/src/backend/package.json", JSON.stringify(p,null,2)+"\n");'; \
     yarn --cwd /src/backend install --production; \
     yarn cache clean; \
     install -d /out/app /out/rootfs /out/notices; \
