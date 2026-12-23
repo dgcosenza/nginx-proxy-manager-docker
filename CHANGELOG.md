@@ -4,6 +4,15 @@ All notable changes to `dgcosenza/nginx-proxy-manager` are documented in this fi
 
 Maintained by **Daniel G. Cosenza from FNX Labs**.
 
+## [2.17.1] - 2026-12-23
+
+### Automated Daily Build
+- Verified components: Nginx Proxy Manager `2.17.1`, Base OS `Debian 13.8 (trixie-slim)`.
+- Architectures verified: `linux/amd64, linux/arm64` (native smoke tests + Dive efficiency gate).
+- Upstream status: refreshed base OS, dependencies, and supply-chain attestations.
+- Vulnerability gate: **0 fixable findings of any severity** in Trivy and Grype (SBOM scan) (35 upstream-unfixed).
+- Published multi-arch digest (Docker Hub + GHCR + GitLab): `dgcosenza/nginx-proxy-manager@sha256:18058e79b97f1055091b7ece077bbf255b0a5b478068a63006a2db83795458bb` (Cosign OIDC signed + SPDX/CycloneDX SBOM + SLSA L3 provenance).
+
 ## [2.17.1] - 2026-12-22
 
 ### Automated Daily Build
