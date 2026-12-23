@@ -11,8 +11,7 @@ Maintained by **Daniel G. Cosenza from FNX Labs**.
 - Architectures verified: `linux/amd64, linux/arm64` (native smoke tests + Dive efficiency gate).
 - Upstream status: refreshed base OS, dependencies, and supply-chain attestations.
 - Vulnerability gate: **0 fixable findings of any severity** in Trivy and Grype (SBOM scan) (35 upstream-unfixed).
-- Published multi-arch digest (Docker Hub + GHCR + GitLab): `dgcosenza/nginx-proxy-manager@sha256:18058e79b97f1055091b7ece077bbf255b0a5b478068a63006a2db83795458bb` (Cosign OIDC signed + SPDX/CycloneDX SBOM + SLSA L3 provenance).
-
+- Published multi-arch digest (Docker Hub + GHCR + GitLab): `dgcosenza/nginx-proxy-manager@sha256:07275a8f7dd9d1049b28fa30b1e5d47df587c6df4e9dffaf6bfbaf3ab226a3a0` (Cosign OIDC signed + SPDX/CycloneDX SBOM + SLSA L3 provenance).
 ## [2.17.1] - 2026-12-22
 
 ### Automated Daily Build
