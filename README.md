@@ -60,14 +60,14 @@ A source-built, multi-arch, rootless **Debian 13 (`trixie-slim`)** container ima
 | Base OS | `Debian 13.8 (trixie-slim)` |
 | Architectures | `linux/amd64, linux/arm64` |
 | Compressed size (per arch) | `amd64: 135.4 MB, arm64: 135.6 MB` |
-| Last verified build (UTC) | `2026-12-24` |
-| Published multi-arch digest | `dgcosenza/nginx-proxy-manager@sha256:211d1f04fcb92772b3fe69f1a42164e647709104f93d7fa7f13f37ff1194e4ec` |
-| GHCR mirror | `ghcr.io/dgcosenza/nginx-proxy-manager@sha256:211d1f04fcb92772b3fe69f1a42164e647709104f93d7fa7f13f37ff1194e4ec` |
-| GitLab mirror | `registry.gitlab.com/dgcosenza/containers/nginx-proxy-manager@sha256:211d1f04fcb92772b3fe69f1a42164e647709104f93d7fa7f13f37ff1194e4ec` |
+| Last verified build (UTC) | `2026-12-25` |
+| Published multi-arch digest | `dgcosenza/nginx-proxy-manager@sha256:36b4044810e0b03a79d4c2a08495ea24278d7b7bf239ee6ab4db70c8061df862` |
+| GHCR mirror | `ghcr.io/dgcosenza/nginx-proxy-manager@sha256:36b4044810e0b03a79d4c2a08495ea24278d7b7bf239ee6ab4db70c8061df862` |
+| GitLab mirror | `registry.gitlab.com/dgcosenza/containers/nginx-proxy-manager@sha256:36b4044810e0b03a79d4c2a08495ea24278d7b7bf239ee6ab4db70c8061df862` |
 | Supply chain | Cosign OIDC signed + SPDX & CycloneDX SBOM attestations + SLSA Build L3 provenance |
-| Security gate (Trivy + Grype on SBOM) | **0 fixable findings of any severity** (35 upstream-unfixed) |
+| Security gate (Trivy + Grype on SBOM) | **0 fixable findings of any severity** (34 upstream-unfixed) |
 
-Currently tracked upstream-unfixed findings (no fix released): `CVE-2025-66471`, `CVE-2025-69720`, `CVE-2026-113351`, `CVE-2026-115506`, `CVE-2026-117610`, `CVE-2026-118370`, `CVE-2026-119373`, `CVE-2026-119374`, `CVE-2026-119379`, `CVE-2026-119586` (+25 more in CI artifacts).
+Currently tracked upstream-unfixed findings (no fix released): `CVE-2025-66471`, `CVE-2025-69720`, `CVE-2026-113351`, `CVE-2026-115506`, `CVE-2026-117610`, `CVE-2026-118370`, `CVE-2026-119373`, `CVE-2026-119374`, `CVE-2026-119379`, `CVE-2026-119586` (+24 more in CI artifacts).
 <!-- versions:end -->
 
 ---
