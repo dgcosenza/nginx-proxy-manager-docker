@@ -31,6 +31,8 @@
 [![FNX Labs Catalog](https://img.shields.io/badge/catalog-FNX%20Labs-0b1020?logo=githubpages&logoColor=white)](https://dgcosenza.github.io/)
 [![Retention Policy](https://img.shields.io/endpoint?url=https%3A%2F%2Fdgcosenza.github.io%2Fbadges%2Fcatalog%2Fretention.json)](https://dgcosenza.github.io/#retention-policy)
 
+> **What it is for (Web & Reverse Proxy):** Graphical web UI for managing NGINX reverse proxy hosts, access lists, and automatic Let's Encrypt SSL/TLS certificates without editing config files manually.
+
 A source-built, multi-arch, rootless **Debian 13 (`trixie-slim`)** container image of [Nginx Proxy Manager](https://nginxproxymanager.com/) combining Debian 13 NGINX, Node 24 LTS, and Certbot without legacy s6-overlay dependencies. Maintained by **Daniel G. Cosenza from FNX Labs**.
 
 - **Docker Hub:** [`dgcosenza/nginx-proxy-manager`](https://hub.docker.com/r/dgcosenza/nginx-proxy-manager)
@@ -45,7 +47,7 @@ A source-built, multi-arch, rootless **Debian 13 (`trixie-slim`)** container ima
 
 `dgcosenza/nginx-proxy-manager` builds official tagged releases of Nginx Proxy Manager from source on Debian 13 (`trixie-slim`) + Node 24 LTS for `linux/amd64` and `linux/arm64`:
 
-- **Rootless by default:** Runs as `USER npm` (`1000:1000`) under `tini` listening on unprivileged ports `8080` (HTTP), `8443` (HTTPS), and `8181` (Admin UI) — map host ports `80:8080`, `443:8443`, `127.0.0.1:81:8181` with `--cap-drop ALL`.
+- **Rootless by default:** Runs as `USER npm` (`1000:1000`) under `tini` listening on unprivileged ports `8080` (HTTP), `8443` (HTTPS), and `8181` (Admin UI) - map host ports `80:8080`, `443:8443`, `127.0.0.1:81:8181` with `--cap-drop ALL`.
 - **Zero runtime package manager bloat:** `npm`, `yarn`, and `corepack` are removed after building the React frontend and backend production dependencies.
 - **Hardened supply chain:** Zero fixable CVEs (Trivy + Grype on SPDX SBOM), Dive `>= 95%`, Cosign OIDC signatures, SPDX + CycloneDX SBOMs, and SLSA Build L3 provenance.
 
@@ -84,7 +86,7 @@ Identical OCI digests are published to **Docker Hub** (`dgcosenza/nginx-proxy-ma
 | `2` | Moving | Latest verified NPM v2 build. |
 | `latest` | Moving | Latest verified NPM build. |
 
-**Retention policy:** Floating/series tags (`latest`, version series) and GitHub Releases are kept indefinitely; current + 2 prior upstream versions are protected; daily `*-YYYYMMDD` snapshots are retained for **30 days** (min 14) and `sha-*` tags for **14 days** (min 7), pruned weekly on Sundays — see the [FNX Labs Retention & Cleanup Policy](https://dgcosenza.github.io/#retention-policy).
+**Retention policy:** Floating/series tags (`latest`, version series) and GitHub Releases are kept indefinitely; current + 2 prior upstream versions are protected; daily `*-YYYYMMDD` snapshots are retained for **30 days** (min 14) and `sha-*` tags for **14 days** (min 7), pruned weekly on Sundays - see the [FNX Labs Retention & Cleanup Policy](https://dgcosenza.github.io/#retention-policy).
 
 **Production pinning:** Pin by immutable digest:
 
@@ -207,5 +209,5 @@ docker buildx build \
 
 ## License
 
-- **Packaging, Dockerfile, scripts, and CI workflows:** [MIT License](https://github.com/dgcosenza/nginx-proxy-manager-docker/blob/main/LICENSE) — copyright **Daniel G. Cosenza from FNX Labs**.
-- **Upstream application (Nginx Proxy Manager):** `MIT` — see [`THIRD-PARTY-NOTICES.md`](https://github.com/dgcosenza/nginx-proxy-manager-docker/blob/main/THIRD-PARTY-NOTICES.md) and [upstream license](https://github.com/NginxProxyManager/nginx-proxy-manager/blob/develop/LICENSE).
+- **Packaging, Dockerfile, scripts, and CI workflows:** [MIT License](https://github.com/dgcosenza/nginx-proxy-manager-docker/blob/main/LICENSE) - copyright **Daniel G. Cosenza from FNX Labs**.
+- **Upstream application (Nginx Proxy Manager):** `MIT` - see [`THIRD-PARTY-NOTICES.md`](https://github.com/dgcosenza/nginx-proxy-manager-docker/blob/main/THIRD-PARTY-NOTICES.md) and [upstream license](https://github.com/NginxProxyManager/nginx-proxy-manager/blob/develop/LICENSE).
