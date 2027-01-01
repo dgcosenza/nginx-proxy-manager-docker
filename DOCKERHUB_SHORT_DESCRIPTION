@@ -1,1 +1,1 @@
-Hardened multi-arch Nginx Proxy Manager built from source on Debian 13 + Node 24 (0 CVEs).
+Nginx Proxy Manager web UI for reverse proxies & Let's Encrypt SSL. Rootless Debian 13, 0 CVEs.
