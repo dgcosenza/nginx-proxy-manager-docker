@@ -10,7 +10,7 @@
     "linux/arm64"
   ],
   "sizes_mb": {
-    "amd64": "135.4",
+    "amd64": "135.5",
     "arm64": "135.6"
   },
   "signed": true,
@@ -22,10 +22,10 @@
   "base_image": "debian:trixie-slim",
   "base_digest": "sha256:faa19aad47c2bab02ff384beff2e98af8a452d6a089015a639b502e123d48979",
   "debian_version": "13.8",
-  "build_date": "2026-12-31",
-  "built_at_utc": "2026-12-31T20:03:29Z",
-  "image_digest": "dgcosenza/nginx-proxy-manager@sha256:df7cccdda043c00e841c8259efe355bdcd3047892ff2cfa0bce5a06383c54a9b",
-  "ghcr_digest": "ghcr.io/dgcosenza/nginx-proxy-manager@sha256:df7cccdda043c00e841c8259efe355bdcd3047892ff2cfa0bce5a06383c54a9b",
+  "build_date": "2027-01-01",
+  "built_at_utc": "2027-01-01T20:13:20Z",
+  "image_digest": "dgcosenza/nginx-proxy-manager@sha256:448719ecdc9ba480c43a5e70ecd8922e326259332ad575609383a8b5d173a44c",
+  "ghcr_digest": "ghcr.io/dgcosenza/nginx-proxy-manager@sha256:448719ecdc9ba480c43a5e70ecd8922e326259332ad575609383a8b5d173a44c",
   "fixable_critical_high": 0,
   "unfixed_cves": [
     "CVE-2025-66471",
